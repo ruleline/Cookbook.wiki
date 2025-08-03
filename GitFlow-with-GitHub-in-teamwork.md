@@ -1,1 +1,1 @@
-![GitFlow with GitHub](https://github.com/user-attachments/assets/68b3e896-cf54-4bee-99e7-5699ac97eb78)
+![GitFlow with GitHub](https://github.com/user-attachments/assets/12c058ff-1de2-468d-841d-b8f640429930)
